@@ -1,0 +1,27 @@
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+publish/
+artifacts/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*.log
+
+# Local secrets & runtime bridge files
+bridge.json
+*.local.json
+*.pdf
+*.png
+!docs/**/*.png

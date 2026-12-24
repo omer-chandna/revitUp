@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>RevitUp</Name>
+    <Assembly>RevitUp\RevitUp.Addin.dll</Assembly>
+    <AddInId>9E74B3C2-5A18-4D91-8F24-6C0A29E1B507</AddInId>
+    <FullClassName>RevitUp.Addin.App</FullClassName>
+    <VendorId>RVUP</VendorId>
+    <VendorDescription>RevitUp — Native Revit 2026 Sheet &amp; Report Automation MCP Bridge</VendorDescription>
+  </AddIn>
+</RevitAddIns>
